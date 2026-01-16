@@ -1,0 +1,9 @@
+import math
+
+num = float(input("Enter a number: "))
+
+if num >= 0:
+    sqrt = math.sqrt(num)
+    print("Square root:", sqrt)
+else:
+    print("Square root of a negative number is not real.")
